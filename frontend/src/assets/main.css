@@ -1,0 +1,40 @@
+
+@import './base.css';
+
+:root {
+  --color-primary: #F47C91;
+  --color-secondary: #FFB6B9;
+  --color-accent: #FFE3E3;
+  --color-background: #FFF8F5;
+  --color-text: #493C4A;
+}
+
+body {
+  display: block;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#app {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: var(--color-primary);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: var(--color-accent);
+  }
+}
